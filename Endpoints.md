@@ -23,6 +23,13 @@ JSON contains: token
 ## Every upcoming endpoint needs in header the following:
 > Authorization: JWT <your_token>
 
+### Retrieve user details
+Link: users/**id**
+
+Method: GET
+
+JSON contains: nothing
+
 ### Create day model
 Link: day/create
 
