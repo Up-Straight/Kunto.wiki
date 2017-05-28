@@ -59,3 +59,12 @@ Method: PATCH
 
 JSON contains: coefficient, good_standing_time, bad_standing_time, total_time, done_training
 
+
+### Update day model
+
+Link: day/**id**
+
+Method: PATCH
+
+JSON contains: coefficient, good_standing_time, bad_standing_time, total_time, done_training
+
