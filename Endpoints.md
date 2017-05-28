@@ -60,7 +60,7 @@ Method: POST
 JSON contains: owner, time
 
 
-### Get exercise mode
+### Get exercise model
 
 Link: execise/**id**
 
@@ -68,7 +68,7 @@ Method: GET
 
 JSON contains: nothing
 
-### Create state
+### Create state model
 
 Link: state/create
 
