@@ -4,7 +4,7 @@ Link: /users/create/
 
 Method: POST
 
-JSON contains: username, first_name, last_name, password
+JSON contains: username, first_name, last_name, password, days(initialize with "[]")
 
 ### Generate session token
 Link: /api-token-auth/
