@@ -23,6 +23,14 @@ JSON contains: token
 ## Every upcoming endpoint needs in header the following:
 > Authorization: JWT <your_token>
 
+### Get current session user
+Link: getuser/
+
+Method:GET
+
+JSON contains: nothing
+
+
 ### Retrieve user details
 Link: users/**id**
 
