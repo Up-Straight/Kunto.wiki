@@ -51,20 +51,28 @@ Method: GET
 
 JSON contains: nothing
 
-### Update day model
+### Create exercise model
 
-Link: day/**id**
+Link: exercise/create
 
-Method: PATCH
+Method: POST
 
-JSON contains: coefficient, good_standing_time, bad_standing_time, total_time, done_training
+JSON contains: owner, time
 
 
-### Update day model
+### Get exercise mode
 
-Link: day/**id**
+Link: execise/**id**
 
-Method: PATCH
+Method: GET
 
-JSON contains: coefficient, good_standing_time, bad_standing_time, total_time, done_training
+JSON contains: nothing
+
+### Create state
+
+Link: state/create
+
+Method: POST
+
+JSON contains: exercise_id, sensor_input_one, sensor_input_two
 
